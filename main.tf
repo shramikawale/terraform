@@ -15,6 +15,8 @@ terraform {
     organization = "awaketech"
 
     workspaces {
+      name = "dev"
+      name = "stage"
       name = "prod"
     }
   }
