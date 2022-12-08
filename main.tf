@@ -16,6 +16,8 @@ terraform {
 
     workspaces {
       name = "prod"
+      name = "dev"
+      name = "stage"
     }
   }
 }
