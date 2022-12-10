@@ -3,7 +3,7 @@ name: "Terraform"
 on:
   push:
     branches:
-      - develop
+      - prod
   pull_request:
 
 jobs:
@@ -66,5 +66,5 @@ jobs:
         run: exit 1
 
       - name: Terraform Apply
-        if: github.ref == 'refs/heads/develop' && github.event_name == 'push'
+        if: github.ref == 'refs/heads/prod' && github.event_name == 'push'
         run: terraform apply -auto-approve -input=false
